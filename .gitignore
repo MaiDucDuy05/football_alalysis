@@ -1,0 +1,19 @@
+# Bỏ video input
+input_videos/
+
+# Bỏ kết quả đầu ra
+output_videos/
+
+# Bỏ model đã train
+models/
+
+# Bỏ checkpoint training
+training/runs/
+training/*.pt
+yolov8x.pt
+
+# File hệ thống và tạm
+*.ipynb_checkpoints/
+*.DS_Store
+__pycache__/
+*.pyc
